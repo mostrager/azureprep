@@ -1,3 +1,4 @@
+import React from 'react';
 export default function Navbar({ page, navigate, hasActive }) {
   const links = [
     ['exam', 'Practice Exam'],
