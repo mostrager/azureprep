@@ -1,0 +1,4 @@
+import React from 'react';
+export default function QuestionNavigation({questions,answers,current,onSelect}) {
+ return <section className="panel question-nav"><div className="panel-heading"><div><span className="eyebrow">EXAM MAP</span><h3>Question navigator</h3></div><span className="muted small">{Object.keys(answers).length} / {questions.length}</span></div><div className="number-grid">{questions.map((q,i)=><button key={q.id} onClick={()=>onSelect(i)} className={`number-btn ${current===i?'current':''} ${answers[q.id]?'answered':''}`} aria-label={`Go to question ${i+1}`}>{i+1}</button>)}</div><div className="legend"><span><i className="legend-current"/>Current</span><span><i className="legend-done"/>Answered</span><span><i className="legend-empty"/>Unanswered</span></div></section>;
+}

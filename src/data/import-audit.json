@@ -1,0 +1,13 @@
+{
+  "sourceFile": "AZ-900_500_Question_Test_Bank_4_Columns(1).csv",
+  "sourceRows": 500,
+  "importedQuestions": 500,
+  "domains": {
+    "Azure architecture and services": 190,
+    "Azure management and governance": 175,
+    "Cloud concepts": 135
+  },
+  "multipleChoiceQuestions": 399,
+  "trueFalseQuestions": 101,
+  "formatNote": "The source CSV contains 399 four-option multiple-choice questions and 101 explicit True/False questions. True/False rows are represented with two faithful choices rather than inventing two additional distractors."
+}

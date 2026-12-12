@@ -1,0 +1,4 @@
+import React from 'react';
+export default function QuestionCard({question,selected,onSelect}) {
+ return <section className="panel question-card"><div className="question-kicker"><span className="eyebrow">{question.domain}</span><span className="type-pill">{question.type==='true-false'?'TRUE / FALSE':'MULTIPLE CHOICE'}</span></div><h2>{question.question}</h2><p className="muted small">Select one answer.</p><div className="options">{question.options.map((option,i)=><button key={option.label} onClick={()=>onSelect(option.label)} className={`option ${selected===option.label?'selected':''}`}><span className="option-key">{question.type==='true-false'?(option.label==='TRUE'?'T':'F'):option.label}</span><span>{option.text}</span><span className="option-check">{selected===option.label?'✓':''}</span></button>)}</div></section>;
+}
