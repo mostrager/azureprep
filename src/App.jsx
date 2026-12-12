@@ -238,6 +238,44 @@ export default function App() {
             onClear={clearAll}
             />
         )}
+        <section className="resource-center page-shell">
+        <div className="resource-heading">
+        <span className="eyebrow">KEEP LEARNING</span>
+        <h2>Additional Study Resources</h2>
+        <p className="muted">
+        Strengthen your Azure knowledge with these additional
+        AZ-900 learning resources.
+        </p>
+        </div>
+
+        <div className="resource-buttons">
+        <a
+        className="btn btn-secondary resource-btn"
+        href="https://az-900-notes.vercel.app/"
+        target="_blank"
+        rel="noopener noreferrer"
+        >
+        <span className="resource-icon">📚</span>
+        <span>
+        <strong>AZ-900 Study Notes</strong>
+        <small>Independent study resource ↗</small>
+        </span>
+        </a>
+
+        <a
+        className="btn btn-primary resource-btn"
+        href="https://learn.microsoft.com/en-us/training/courses/az-900t00#course-syllabus"
+        target="_blank"
+        rel="noopener noreferrer"
+        >
+        <span className="resource-icon">☁️</span>
+        <span>
+        <strong>Microsoft Learn</strong>
+        <small>Official AZ-900 learning path ↗</small>
+        </span>
+        </a>
+        </div>
+        </section>
         </div>
     );
 }

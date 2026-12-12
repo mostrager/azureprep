@@ -57,3 +57,88 @@
     transform: translateY(-2px);
     opacity: 0.85;
 }
+
+/* Additional AZ-900 Study Resources */
+
+.resource-center {
+    padding-top: 45px;
+    padding-bottom: 55px;
+    border-top: 1px solid var(--line);
+    margin-top: 45px;
+}
+
+.resource-heading {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.resource-heading h2 {
+    font: 600 27px 'Segoe UI', sans-serif;
+    letter-spacing: -1px;
+    margin: 10px 0;
+}
+
+.resource-heading p {
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+.resource-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 16px;
+    flex-wrap: wrap;
+}
+
+.resource-btn {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 13px;
+    min-width: 260px;
+    text-align: left;
+    text-decoration: none;
+    padding: 15px 20px;
+}
+
+.resource-btn span:last-child {
+    display: grid;
+    gap: 5px;
+}
+
+.resource-btn strong {
+    font-size: 13px;
+}
+
+.resource-btn small {
+    font-size: 10px;
+    opacity: 0.75;
+}
+
+.resource-icon {
+    font-size: 23px;
+}
+
+.resource-btn:hover {
+    transform: translateY(-3px);
+}
+
+@media (max-width: 560px) {
+    .resource-center {
+        padding-top: 35px;
+        padding-bottom: 40px;
+    }
+
+    .resource-heading h2 {
+        font-size: 23px;
+    }
+
+    .resource-buttons {
+        flex-direction: column;
+    }
+
+    .resource-btn {
+        width: 100%;
+        min-width: unset;
+    }
+}
